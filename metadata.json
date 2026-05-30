@@ -1,0 +1,6 @@
+{
+  "name": "텍스트 도서관",
+  "description": "핸드폰속 텍스트 파일을 모아서 읽고 폴더별로 관리하는 모바일 도서관 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
